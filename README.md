@@ -9,7 +9,7 @@
 <!-- Subline below typing -->
 <div align="center">
   <p>
-    <strong>BSCS | DSU '27</strong> · Co-Lead @GDGoC-DSU · SDE-Intern @VectraCom · Ex-iBEXian
+    <strong>BSCS | DSU '27</strong> · AI-Intern @Systems.Ltd· Co-Lead '25 @GDGoC-DSU · X-Intern @VectraCom 
   </p>
   <p>
     <em>Learning, Building and still figuring it out </em>
